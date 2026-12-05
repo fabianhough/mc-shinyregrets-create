@@ -19,7 +19,7 @@ Exact versions are pinned in each mod's metadata file under `mods/` and `shaderp
 
 ---
 
-## Chosen mods (67)
+## Chosen mods (68)
 
 ### Performance and rendering
 | Mod | Side | Why |
@@ -88,6 +88,7 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 |---|---|---|
 | [Carry On](https://modrinth.com/mod/carry-on) | both | Enabler for moving animals and relocating mob spawners. |
 | [Nature's Compass](https://modrinth.com/mod/natures-compass) | both | Biome finder. Removes the frustration of hunting for a specific biome; fun over friction. |
+| [Explorer's Compass](https://modrinth.com/mod/explorers-compass) | both | Structure finder, the companion to Nature's Compass (vanilla and modded structures). Same fun-over-friction reasoning; directly useful for finding a Nether Fortress for blazes. Kept at default settings (no XP cost, no durability, nothing blacklisted, coordinates shown; teleport only for creative/op/cheats). Added for 0.6.1. |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | both | Backpacks that scale well, a clean answer to inventory pressure. |
 | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | both | Storage with upgrades. Briefly cut because backpacks already cover a lot, then kept for players who want the customization. |
 | [Storage Drawers](https://modrinth.com/mod/storagedrawers) | both | Bulk drawer storage. Drawers register NeoForge's standard item handler, so Create funnels, chutes, mechanical arms and logistics blocks work with them without a compat mod. Whether drawers work as storage on a moving contraption is untested (the mod has no Create-specific code). The optional "Create: Storage Drawers compat" mod only changes drawer recipes to Create materials; not added. Added for 0.6.1. |
@@ -223,7 +224,7 @@ MezzConfig ──── JEI
 JEI ─────────── Just Enough Resources
 ```
 
-Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers, LambDynamicLights (bundles its own libraries), Just Enough Breeding, Just Enough Effect Descriptions) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
+Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers, LambDynamicLights (bundles its own libraries), Just Enough Breeding, Just Enough Effect Descriptions, Explorer's Compass) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
 
 ---
 

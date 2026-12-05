@@ -112,6 +112,6 @@ Modrinth's dependency list (what packwiz uses) doesn't always match what the jar
 
 ### Minecraft version range appears to exclude 1.21.1
 - **Seen:** 2026-11-21, during the jar requirement check.
-- **Detail:** Iris, JEI and Nature's Compass declare `versionRange = "[1.21,1.21.1)"` for Minecraft, which read literally excludes 1.21.1. Why it works is unknown.
+- **Detail:** Iris, JEI, Nature's Compass and Explorer's Compass declare `versionRange = "[1.21,1.21.1)"` for Minecraft, which read literally excludes 1.21.1 (Maven's own range code confirms that reading). Why it works is unknown.
 - **Observed:** all three load fine on 1.21.1; tested in Prism across v0.1.0 to v0.3.1.
 - **Action:** none. If a future update of one of these refuses to start with a version error, look here first.
