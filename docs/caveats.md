@@ -99,6 +99,7 @@ Modrinth's dependency list (what packwiz uses) doesn't always match what the jar
 | Create: Vibrant Vaults | Requires Create, pinned to 6.0.2 | Accepts the pack's Create 6.0.10 |
 | Create: Liquid Fuel | No dependencies | Requires Create |
 | Create Stuff 'N Additions | No dependencies | No dependencies (still needs Create to do anything) |
+| LambDynamicLights | Requires Fabric API | The NeoForge jar needs no Fabric API; its own libraries (API, SpruceUI, Yumi, PrideLib) are bundled. packwiz tried to add Fabric API, found no NeoForge build and skipped it. |
 
 ---
 

@@ -19,7 +19,7 @@ Exact versions are pinned in each mod's metadata file under `mods/` and `shaderp
 
 ---
 
-## Chosen mods (63)
+## Chosen mods (64)
 
 ### Performance and rendering
 | Mod | Side | Why |
@@ -72,6 +72,7 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | both | Reverb and sound occlusion. Beta-only on NeoForge 1.21.1; accepted as an exception given its track record (see [Exceptions](#exceptions)). |
 | [BetterF3](https://modrinth.com/mod/betterf3) | client | Cleaner, configurable F3 debug screen. |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | client | Renders the outer skin layer in 3D. |
+| [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | client | Held and dropped light sources (torches, lanterns and more) light up their surroundings. Without it, a friend holding a torch lit nothing unless shaders were on (Complementary and Bliss render handheld light themselves). Chosen over Sodium Dynamic Lights, which needs Sodium Options API and so is incompatible with Sodium 0.8.12 and newer. Integrates with Sodium's settings through Sodium's new Config API. Added for 0.6.1. |
 
 ### Combat
 | Mod | Side | Why |
@@ -218,7 +219,7 @@ Searchables ─── Controlling
 MezzConfig ──── JEI
 ```
 
-Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
+Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers, LambDynamicLights (bundles its own libraries)) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
 
 ---
 
