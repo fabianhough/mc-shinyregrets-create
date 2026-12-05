@@ -47,6 +47,11 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 - **Detail:** `config/rightclickharvest.json5` sets `requireHoe: true` (the mod's default is `false`); the other values match the mod's 4.7.2 defaults. It's included in the `.mrpack` as an override file, so it reaches clients and the server.
 - **Action:** to change a pack default, change this file in the repo, not in an instance or on the server. A pack update may reset the file to the pack's version. After deploying, check that `/data/config/rightclickharvest.json5` on the server shows `requireHoe: true`, since that's the copy that controls multiplayer.
 
+### Team-visible waystones don't get Xaero's waypoints
+- **Seen:** 2026-12-05, on the server.
+- **Detail:** Xaero's Minimap's built-in Waystones support (`SupportWaystones`) creates waypoints only for waystones with **Activation** visibility (once the player has activated them) or **Global** visibility, plus sharestones. Waystones 21.1.47 also offers **Team** and **Shard only** visibility, which Xaero's code doesn't handle, so those waystones never get a waypoint. Confirmed from both jars.
+- **Action:** on this friends-only server, use **Global** visibility instead of Team (same practical effect), or leave waystones on Activation. The separate Xaero's/Waystones compat mod is unlikely to help (it reacts to activation) and would duplicate the other waypoints.
+
 ### Worldgen mods need deciding before the server world
 - **Seen:** 2026-11-21, while Tectonic and Terralith were in the pack (0.3.0 to 0.4.0; removed before any server world existed).
 - **Detail:** terrain and biome mods shape chunks as they generate. Per Terralith's Modrinth page, it can't be removed from an existing world and shouldn't be added to one. Adding a worldgen mod later leaves a visible seam between old and new terrain; removing one can break the world.
