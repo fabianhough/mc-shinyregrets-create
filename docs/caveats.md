@@ -11,7 +11,7 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 ### packwiz picks the newest version regardless of release channel
 - **Seen:** 2026-11-21, while adding JEI and Create: Enchantment Industry.
 - **Detail:** `packwiz modrinth add` (and `packwiz update`) choose the most recently published version, betas included. Confirmed in packwiz's source (`modrinth/modrinth.go`, `getLatestVersion`).
-- **Action:** stable versions are pinned with `--version-id` when adding. **`packwiz update --all` would bump JEI and Enchantment Industry to betas**, so check channels after any update.
+- **Action:** stable versions are pinned with `--version-id` when adding. **`packwiz update --all` would bump JEI and Enchantment Industry to betas, and Just Enough Resources to an alpha**, so check channels after any update.
 
 ### packwiz warns about Moonlight Lib's version numbers
 - **Seen:** 2026-11-22, adding Supplementaries.
