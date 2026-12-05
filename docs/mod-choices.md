@@ -19,7 +19,7 @@ Exact versions are pinned in each mod's metadata file under `mods/` and `shaderp
 
 ---
 
-## Chosen mods (61)
+## Chosen mods (68)
 
 ### Performance and rendering
 | Mod | Side | Why |
@@ -52,6 +52,9 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | both | World map. Create requires ≥ 1.40.2 for its built-in train-map overlay. |
 | [JEI](https://modrinth.com/mod/jei) | both | The sole recipe viewer. Create ships a JEI plugin. EMI was tried and turned off: it added little over JEI, its UI scales a bit too large, and its recipe tree handles Create poorly. |
 | [Jade](https://modrinth.com/mod/jade) | both | Block and entity info on look-at. |
+| [Just Enough Resources](https://modrinth.com/mod/just-enough-resources-jer) | client | JEI pages for ore distribution by height, mob drops, dungeon loot and villager trades: answers the "where do I get X?" questions that drive progression. Chosen over Advanced Loot Info, which was tested and judged too much information (and is beta-only). Pinned to the only stable build, 1.6.0.57; newer builds are alphas. Added for 0.6.1. |
+| [Just Enough Breeding](https://modrinth.com/mod/justenoughbreeding) | both | JEI pages showing what each animal breeds with. Added for 0.6.1. |
+| [Just Enough Effect Descriptions](https://modrinth.com/mod/just-enough-effect-descriptions-jeed) | client | JEI pages describing every status effect. Added for 0.6.1. |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | both | Hunger and saturation display. |
 | [Controlling](https://modrinth.com/mod/controlling) | client | Keybind search. |
 | [Default Options](https://modrinth.com/mod/default-options) | client | Lets the pack ship default keybinds (from `config/defaultoptions/`) without overwriting players' own settings on updates. Added to resolve the B-key conflict between Sophisticated Backpacks and Xaero's Minimap (see [Caveats](caveats.md#b-key-opens-both-the-backpack-and-a-xaeros-waypoint-screen)). |
@@ -72,6 +75,7 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | both | Reverb and sound occlusion. Beta-only on NeoForge 1.21.1; accepted as an exception given its track record (see [Exceptions](#exceptions)). |
 | [BetterF3](https://modrinth.com/mod/betterf3) | client | Cleaner, configurable F3 debug screen. |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | client | Renders the outer skin layer in 3D. |
+| [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | client | Held and dropped light sources (torches, lanterns and more) light up their surroundings. Without it, a friend holding a torch lit nothing unless shaders were on (Complementary and Bliss render handheld light themselves). Chosen over Sodium Dynamic Lights, which needs Sodium Options API and so is incompatible with Sodium 0.8.12 and newer. Integrates with Sodium's settings through Sodium's new Config API. Added for 0.6.1. |
 
 ### Combat
 | Mod | Side | Why |
@@ -84,8 +88,10 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 |---|---|---|
 | [Carry On](https://modrinth.com/mod/carry-on) | both | Enabler for moving animals and relocating mob spawners. |
 | [Nature's Compass](https://modrinth.com/mod/natures-compass) | both | Biome finder. Removes the frustration of hunting for a specific biome; fun over friction. |
+| [Explorer's Compass](https://modrinth.com/mod/explorers-compass) | both | Structure finder, the companion to Nature's Compass (vanilla and modded structures). Same fun-over-friction reasoning; directly useful for finding a Nether Fortress for blazes. Kept at default settings (no XP cost, no durability, nothing blacklisted, coordinates shown; teleport only for creative/op/cheats). Added for 0.6.1. |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | both | Backpacks that scale well, a clean answer to inventory pressure. |
 | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | both | Storage with upgrades. Briefly cut because backpacks already cover a lot, then kept for players who want the customization. |
+| [Storage Drawers](https://modrinth.com/mod/storagedrawers) | both | Bulk drawer storage. Drawers register NeoForge's standard item handler, so Create funnels, chutes, mechanical arms and logistics blocks work with them without a compat mod. Whether drawers work as storage on a moving contraption is untested (the mod has no Create-specific code). The optional "Create: Storage Drawers compat" mod only changes drawer recipes to Create materials; not added. Added for 0.6.1. |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | both | Death and graves. Chosen over Epitaphs: it integrates well with Xaero's and is less obnoxious than Epitaphs was on the ATM10 Aeronautics server. |
 | [Gravestone x Curios API Compat](https://modrinth.com/mod/gravestone-x-curios-api-compat) | both | Grave handling for Curios slots, so worn backpacks come back. |
 | [Curios API](https://modrinth.com/mod/curios) | both | Accessory slots. Crucial to the setup: GraveStone's Curios compat depends on it. Promoted from a dependency to a chosen mod. |
@@ -100,6 +106,7 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Supplementaries](https://modrinth.com/mod/supplementaries) | both | Vanilla-style blocks and items (jars, signposts, faucets, sconces, planters, ropes, sacks, a quiver, flax and more). Fits vanilla++. Requires Sodium 0.8.12 or newer (see [Caveats](caveats.md#supplementaries-requires-sodium-0812-or-newer)). Its worldgen (wild flax, road signs) only appears in newly generated chunks. |
 | [Amendments](https://modrinth.com/mod/amendments) | both | Tweaks to vanilla blocks (wall lanterns, better cauldrons, hanging pots and more). Same team as Supplementaries. |
 | [Comforts](https://modrinth.com/mod/comforts) | both | Sleeping bags (sleep anywhere without moving your spawn) and hammocks (skip the day). |
+| [Crafting on a Stick](https://modrinth.com/mod/crafting-on-a-stick) | both | Portable workstations: crafting table, anvil, loom, grindstone, cartography table, stonecutter and smithing table on a stick. Use from the hand, or put one in a Curios slot and press **X** (pack default; the mod's default is V, which Easy Villagers already uses). Added for 0.6.1. |
 
 ### Create: core and integrations
 | Mod | Side | Why |
@@ -214,9 +221,10 @@ Configurable ── Neruina
 CreativeCore ── AmbientSounds
 Searchables ─── Controlling
 MezzConfig ──── JEI
+JEI ─────────── Just Enough Resources
 ```
 
-Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
+Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers, LambDynamicLights (bundles its own libraries), Just Enough Breeding, Just Enough Effect Descriptions, Explorer's Compass) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
 
 ---
 
@@ -235,7 +243,9 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 ---
 
 ## Under consideration
-Nothing right now.
+| Mod | Notes |
+|---|---|
+| [Crafting Tweaks](https://modrinth.com/mod/crafting-tweaks) | Rotate, balance, spread or clear crafting grids; right-click the output to craft a full stack. Stable, needs only Balm; Sophisticated Backpacks and Storage list it as an optional integration. Its hold-**W** transfer may overlap Create's hold-W Ponder in inventory screens (untested). Considered for later (2026-12-05). |
 
 ### Approved, add when needed
 Already vetted as OK to add; not in the pack yet only because they aren't needed now (the servers will be small). If a need comes up, add them to the pack for everyone, without re-litigating whether they belong (decided 2026-11-21).

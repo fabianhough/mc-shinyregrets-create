@@ -11,7 +11,7 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 ### packwiz picks the newest version regardless of release channel
 - **Seen:** 2026-11-21, while adding JEI and Create: Enchantment Industry.
 - **Detail:** `packwiz modrinth add` (and `packwiz update`) choose the most recently published version, betas included. Confirmed in packwiz's source (`modrinth/modrinth.go`, `getLatestVersion`).
-- **Action:** stable versions are pinned with `--version-id` when adding. **`packwiz update --all` would bump JEI and Enchantment Industry to betas**, so check channels after any update.
+- **Action:** stable versions are pinned with `--version-id` when adding. **`packwiz update --all` would bump JEI and Enchantment Industry to betas, and Just Enough Resources to an alpha**, so check channels after any update.
 
 ### packwiz warns about Moonlight Lib's version numbers
 - **Seen:** 2026-11-22, adding Supplementaries.
@@ -46,6 +46,11 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 - **Seen:** 2026-11-22.
 - **Detail:** `config/rightclickharvest.json5` sets `requireHoe: true` (the mod's default is `false`); the other values match the mod's 4.7.2 defaults. It's included in the `.mrpack` as an override file, so it reaches clients and the server.
 - **Action:** to change a pack default, change this file in the repo, not in an instance or on the server. A pack update may reset the file to the pack's version. After deploying, check that `/data/config/rightclickharvest.json5` on the server shows `requireHoe: true`, since that's the copy that controls multiplayer.
+
+### Team-visible waystones don't get Xaero's waypoints
+- **Seen:** 2026-12-05, on the server.
+- **Detail:** Xaero's Minimap's built-in Waystones support (`SupportWaystones`) creates waypoints only for waystones with **Activation** visibility (once the player has activated them) or **Global** visibility, plus sharestones. Waystones 21.1.47 also offers **Team** and **Shard only** visibility, which Xaero's code doesn't handle, so those waystones never get a waypoint. Confirmed from both jars.
+- **Action:** on this friends-only server, use **Global** visibility instead of Team (same practical effect), or leave waystones on Activation. The separate Xaero's/Waystones compat mod is unlikely to help (it reacts to activation) and would duplicate the other waypoints.
 
 ### Worldgen mods need deciding before the server world
 - **Seen:** 2026-11-21, while Tectonic and Terralith were in the pack (0.3.0 to 0.4.0; removed before any server world existed).
@@ -99,6 +104,7 @@ Modrinth's dependency list (what packwiz uses) doesn't always match what the jar
 | Create: Vibrant Vaults | Requires Create, pinned to 6.0.2 | Accepts the pack's Create 6.0.10 |
 | Create: Liquid Fuel | No dependencies | Requires Create |
 | Create Stuff 'N Additions | No dependencies | No dependencies (still needs Create to do anything) |
+| LambDynamicLights | Requires Fabric API | The NeoForge jar needs no Fabric API; its own libraries (API, SpruceUI, Yumi, PrideLib) are bundled. packwiz tried to add Fabric API, found no NeoForge build and skipped it. |
 
 ---
 
@@ -106,6 +112,6 @@ Modrinth's dependency list (what packwiz uses) doesn't always match what the jar
 
 ### Minecraft version range appears to exclude 1.21.1
 - **Seen:** 2026-11-21, during the jar requirement check.
-- **Detail:** Iris, JEI and Nature's Compass declare `versionRange = "[1.21,1.21.1)"` for Minecraft, which read literally excludes 1.21.1. Why it works is unknown.
+- **Detail:** Iris, JEI, Nature's Compass and Explorer's Compass declare `versionRange = "[1.21,1.21.1)"` for Minecraft, which read literally excludes 1.21.1 (Maven's own range code confirms that reading). Why it works is unknown.
 - **Observed:** all three load fine on 1.21.1; tested in Prism across v0.1.0 to v0.3.1.
 - **Action:** none. If a future update of one of these refuses to start with a version error, look here first.
