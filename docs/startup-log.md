@@ -13,6 +13,21 @@ Summarize the logs here; don't commit raw logs (they can contain player names an
 
 ---
 
+## 0.6.1 (2026-12-05)
+
+Upgrade from 0.6.0. Summary from the server's `logs/latest.log` (the install step isn't in this log).
+
+### Working as intended
+- **New mods:** Crafting on a Stick, Storage Drawers, Just Enough Breeding and Explorer's Compass loaded on the server. LambDynamicLights, Just Enough Resources and Just Enough Effect Descriptions are client-only and correctly absent.
+- **Startup:** `Done (0.882s)!`; ModernFix reports 16.1 s total server load. Java 21.0.13 (Eclipse Adoptium).
+- **Backups:** backup on startup succeeded, with both chat notices.
+- **Join test:** a 0.6.1 client connected without problems.
+
+### Harmless noise
+Same as 0.6.0: 538 loot-table errors, the `AbstractClientPlayer` dist error and the Create Deco `placard` recipe error. No warnings or errors from the new mods.
+
+---
+
 ## 0.6.0 (2026-11-25)
 
 Upgrade from 0.5.0, on a new server machine (data copied over with rsync). Modpack resolved as `shinyregrets-create 0.6.0`.
