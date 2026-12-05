@@ -155,3 +155,4 @@ key_key.jei.nextCategory:key.keyboard.page.down:SHIFT
 key_key.jei.closeRecipeGui:key.keyboard.escape:
 key_key.jei.copy.recipe.id:key.keyboard.unknown:
 key_key.entityculling.toggle:key.keyboard.unknown:
+key_crafting_on_a_stick.key.open_curios:key.keyboard.x:

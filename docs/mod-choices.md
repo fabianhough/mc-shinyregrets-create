@@ -19,7 +19,7 @@ Exact versions are pinned in each mod's metadata file under `mods/` and `shaderp
 
 ---
 
-## Chosen mods (61)
+## Chosen mods (63)
 
 ### Performance and rendering
 | Mod | Side | Why |
@@ -86,6 +86,7 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Nature's Compass](https://modrinth.com/mod/natures-compass) | both | Biome finder. Removes the frustration of hunting for a specific biome; fun over friction. |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | both | Backpacks that scale well, a clean answer to inventory pressure. |
 | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | both | Storage with upgrades. Briefly cut because backpacks already cover a lot, then kept for players who want the customization. |
+| [Storage Drawers](https://modrinth.com/mod/storagedrawers) | both | Bulk drawer storage. Drawers register NeoForge's standard item handler, so Create funnels, chutes, mechanical arms and logistics blocks work with them without a compat mod. Whether drawers work as storage on a moving contraption is untested (the mod has no Create-specific code). The optional "Create: Storage Drawers compat" mod only changes drawer recipes to Create materials; not added. Added for 0.6.1. |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | both | Death and graves. Chosen over Epitaphs: it integrates well with Xaero's and is less obnoxious than Epitaphs was on the ATM10 Aeronautics server. |
 | [Gravestone x Curios API Compat](https://modrinth.com/mod/gravestone-x-curios-api-compat) | both | Grave handling for Curios slots, so worn backpacks come back. |
 | [Curios API](https://modrinth.com/mod/curios) | both | Accessory slots. Crucial to the setup: GraveStone's Curios compat depends on it. Promoted from a dependency to a chosen mod. |
@@ -100,6 +101,7 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Supplementaries](https://modrinth.com/mod/supplementaries) | both | Vanilla-style blocks and items (jars, signposts, faucets, sconces, planters, ropes, sacks, a quiver, flax and more). Fits vanilla++. Requires Sodium 0.8.12 or newer (see [Caveats](caveats.md#supplementaries-requires-sodium-0812-or-newer)). Its worldgen (wild flax, road signs) only appears in newly generated chunks. |
 | [Amendments](https://modrinth.com/mod/amendments) | both | Tweaks to vanilla blocks (wall lanterns, better cauldrons, hanging pots and more). Same team as Supplementaries. |
 | [Comforts](https://modrinth.com/mod/comforts) | both | Sleeping bags (sleep anywhere without moving your spawn) and hammocks (skip the day). |
+| [Crafting on a Stick](https://modrinth.com/mod/crafting-on-a-stick) | both | Portable workstations: crafting table, anvil, loom, grindstone, cartography table, stonecutter and smithing table on a stick. Use from the hand, or put one in a Curios slot and press **X** (pack default; the mod's default is V, which Easy Villagers already uses). Added for 0.6.1. |
 
 ### Create: core and integrations
 | Mod | Side | Why |
@@ -216,7 +218,7 @@ Searchables ─── Controlling
 MezzConfig ──── JEI
 ```
 
-Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
+Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
 
 ---
 
