@@ -19,7 +19,7 @@ Exact versions are pinned in each mod's metadata file under `mods/` and `shaderp
 
 ---
 
-## Chosen mods (64)
+## Chosen mods (67)
 
 ### Performance and rendering
 | Mod | Side | Why |
@@ -52,6 +52,9 @@ Shaders are bundled but chosen per player in Iris's shader menu. Modrinth publis
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | both | World map. Create requires ≥ 1.40.2 for its built-in train-map overlay. |
 | [JEI](https://modrinth.com/mod/jei) | both | The sole recipe viewer. Create ships a JEI plugin. EMI was tried and turned off: it added little over JEI, its UI scales a bit too large, and its recipe tree handles Create poorly. |
 | [Jade](https://modrinth.com/mod/jade) | both | Block and entity info on look-at. |
+| [Just Enough Resources](https://modrinth.com/mod/just-enough-resources-jer) | client | JEI pages for ore distribution by height, mob drops, dungeon loot and villager trades: answers the "where do I get X?" questions that drive progression. Chosen over Advanced Loot Info, which was tested and judged too much information (and is beta-only). Pinned to the only stable build, 1.6.0.57; newer builds are alphas. Added for 0.6.1. |
+| [Just Enough Breeding](https://modrinth.com/mod/justenoughbreeding) | both | JEI pages showing what each animal breeds with. Added for 0.6.1. |
+| [Just Enough Effect Descriptions](https://modrinth.com/mod/just-enough-effect-descriptions-jeed) | client | JEI pages describing every status effect. Added for 0.6.1. |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | both | Hunger and saturation display. |
 | [Controlling](https://modrinth.com/mod/controlling) | client | Keybind search. |
 | [Default Options](https://modrinth.com/mod/default-options) | client | Lets the pack ship default keybinds (from `config/defaultoptions/`) without overwriting players' own settings on updates. Added to resolve the B-key conflict between Sophisticated Backpacks and Xaero's Minimap (see [Caveats](caveats.md#b-key-opens-both-the-backpack-and-a-xaeros-waypoint-screen)). |
@@ -217,6 +220,7 @@ Configurable ── Neruina
 CreativeCore ── AmbientSounds
 Searchables ─── Controlling
 MezzConfig ──── JEI
+JEI ─────────── Just Enough Resources
 ```
 
 Everything else (Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Colorwheel Patcher, Clumps, Xaero's, Jade, AppleSkin, Mouse Tweaks, Freecam, Ok Zoomer, Sound Physics Remastered, 3D Skin Layers, spark, Carry On, Nature's Compass, GraveStone, Lootr, Farmer's Delight, Easy Villagers, Chimes, Comforts, Crafting on a Stick, Storage Drawers, LambDynamicLights (bundles its own libraries)) stands alone. Create Stuff 'N Additions declares no dependency on Create at all, on Modrinth or in its jar; it works because Create is in the pack.
