@@ -243,7 +243,9 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 ---
 
 ## Under consideration
-Nothing right now.
+| Mod | Notes |
+|---|---|
+| [Crafting Tweaks](https://modrinth.com/mod/crafting-tweaks) | Rotate, balance, spread or clear crafting grids; right-click the output to craft a full stack. Stable, needs only Balm; Sophisticated Backpacks and Storage list it as an optional integration. Its hold-**W** transfer may overlap Create's hold-W Ponder in inventory screens (untested). Considered for later (2026-12-05). |
 
 ### Approved, add when needed
 Already vetted as OK to add; not in the pack yet only because they aren't needed now (the servers will be small). If a need comes up, add them to the pack for everyone, without re-litigating whether they belong (decided 2026-11-21).
