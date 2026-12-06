@@ -3,7 +3,7 @@ A modded Minecraft modpack designed to primarily feature the Create mod.
 
 ## Purpose
 
-Get a small group of friends comfortable with Minecraft again, with modded Minecraft, and especially with Create. The pack is a polished vanilla++ base with Create as the depth. Adventure and exploration content (structures, dungeons, new mobs) is intentionally deferred to a later phase, once the group is at an advanced level. See the principles in [Mod Choices](docs/mod-choices.md#principles).
+Get a small group of friends comfortable with Minecraft again, with modded Minecraft, and especially with Create. The pack is a polished vanilla++ base with Create as the depth. Adventure and exploration content comes in measured steps once the group is comfortable: 0.7.0 adds new terrain, redesigned vanilla structures and friendly critters, without boss mods or new progression systems. See the principles in [Mod Choices](docs/mod-choices.md#principles).
 
 ## Pack targets
 
@@ -30,7 +30,7 @@ Working rules for this pack (for humans and agents alike). Added as they are agr
 1. **Modrinth-only sourcing.** Every mod must be available on Modrinth and added via `packwiz modrinth add`. No CurseForge, GitHub, or direct-URL sources.
 2. **Stable releases only.** Use Modrinth versions marked "release", not beta or alpha. packwiz picks the newest version regardless of channel, so add mods with an explicit `--version-id` when the newest is a beta. Exceptions are decided case by case and logged in [Mod Choices](docs/mod-choices.md#exceptions).
 3. **One PR per version.** Each pack version is built on its own pull request. The flow: research proposed mods and report back (nothing is added until approved); add approved mods to the version's PR; export the `.mrpack` for a local test in Prism; once the local test passes, upload that build to Modrinth as a new version; then the PR is reviewed and merged.
-4. **Versioning.** Additions that keep the current feel (quality-of-life, decor, small content that slots into the existing progression) are patch releases in the current series (0.6.x). Anything that fundamentally changes how the game plays (a new progression system, adventure or dungeon content, worldgen overhauls, major mechanics changes) starts a new minor version (0.7.0). When researching a proposed mod, say which side of that line it falls on.
+4. **Versioning.** Additions that keep the current feel (quality-of-life, decor, small content that slots into the existing progression) are patch releases in the current series (e.g. 0.6.x). Anything that fundamentally changes how the game plays (a new progression system, adventure or dungeon content, worldgen overhauls, major mechanics changes) starts the next minor version (e.g. 0.7.0). When researching a proposed mod, say which side of that line it falls on. Planned versions are listed in [Mod Choices](docs/mod-choices.md#planned-updates).
 
 ## Tooling
 
