@@ -256,7 +256,7 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 | [Dusty Decorations](https://modrinth.com/mod/dusty-decorations) | Rustic port and market decor. Its page calls it a work in progress (2026-12-06). |
 
 ### Create considerations
-Create add-ons in the same "gameplay will decide" spirit, kept apart because they're likely to come in together as a later Create-focused update alongside Create Aeronautics (2026-12-06).
+Create add-ons we probably intend to add, with more thought, when the time is right; still not certain they're worth it. Likely to come in together as a later Create-focused update alongside Create Aeronautics (2026-12-06).
 
 | Mod | Notes |
 |---|---|
@@ -268,6 +268,15 @@ Create add-ons in the same "gameplay will decide" spirit, kept apart because the
 | [Create: Interiors](https://modrinth.com/mod/interiors) | Chairs, kelp seats and sofas that work as seats on contraptions and trains. |
 | [Create: Bells & Whistles](https://modrinth.com/mod/bellsandwhistles) | 36 train-themed decor and utility blocks: station platforms, headlights, a "Metro" palette, grab bars, train pilots. |
 | [Create: Blocks & Bogies](https://modrinth.com/mod/blocks-bogies) | Cosmetic bogie styles chosen from a menu. Doesn't need Steam 'n' Rails. |
+
+### Decor considerations
+Decor mods we probably intend to add, with more thought, when the time is right; still not certain they're worth it (2026-12-06). All add blocks, so they're needed on clients too.
+
+| Mod | Notes |
+|---|---|
+| [Chipped](https://modrinth.com/mod/chipped) | Over 11,000 vanilla-style variants of vanilla blocks, made at seven workbenches. Too many options for now. Needs Athena and Resourceful Lib. |
+| Macaw's | Vanilla-style building pieces, one mod per type: [Doors](https://modrinth.com/mod/macaws-doors), [Windows](https://modrinth.com/mod/macaws-windows), [Bridges](https://modrinth.com/mod/macaws-bridges), [Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls), [Lights and Lamps](https://modrinth.com/mod/macaws-lights-and-lamps), [Stairs and Balconies](https://modrinth.com/mod/macaws-stairs), [Trapdoors](https://modrinth.com/mod/macaws-trapdoors). Which ones is still to be decided. |
+| [Immersive Paintings](https://modrinth.com/mod/immersive-paintings) | Custom paintings from dragged-in images, screenshots or URLs, pixelated to fit; the server stores the images (config limits bandwidth and storage). |
 
 ### Approved, add when needed
 Already vetted as OK to add; not in the pack yet only because they aren't needed now (the servers will be small). If a need comes up, add them to the pack for everyone, without re-litigating whether they belong (decided 2026-11-21).
