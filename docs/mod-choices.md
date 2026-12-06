@@ -255,6 +255,20 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 | [Lithosphere](https://modrinth.com/mod/lithosphere) | Terrain-shape overhaul in the same space as Tectonic, and makes biomes larger. Needs Lithostitched; conflicts with other datapacks that change overworld terrain (2026-12-06). |
 | [Dusty Decorations](https://modrinth.com/mod/dusty-decorations) | Rustic port and market decor. Its page calls it a work in progress (2026-12-06). |
 
+### Create considerations
+Create add-ons in the same "gameplay will decide" spirit, kept apart because they're likely to come in together as a later Create-focused update alongside Create Aeronautics (2026-12-06).
+
+| Mod | Notes |
+|---|---|
+| [Create Aeronautics](https://modrinth.com/mod/create-aeronautics) | Airships, planes and cars built from contraptions. Needs Sable (physics library). A major addition of its own (0.7.0-scale). Related compat to check then: Carry On + Create Aeronautics Compat (we have Carry On) and Sable: Physics Compat. |
+| [Create: Pattern Schematics](https://modrinth.com/mod/create-pattern-schematics) | Repeating schematics for the schematicannon. Useful and low-impact; too early in the world's Create progress to matter yet. |
+| [Create: The Factory Must Grow](https://modrinth.com/mod/create-tfmg) | Oil, heavy industry and a long new production chain. A big gameplay addition (0.7.0-scale). |
+| [Create Railways Navigator](https://modrinth.com/mod/create-railways-navigator) | Route planning and timetables for trains. Hard to judge until the world has trains. |
+| [Create: Shuffle Filter](https://modrinth.com/mod/create-shuffle-filter) | A filter that makes deployers place random blocks from a list. |
+| [Create: Interiors](https://modrinth.com/mod/interiors) | Chairs, kelp seats and sofas that work as seats on contraptions and trains. |
+| [Create: Bells & Whistles](https://modrinth.com/mod/bellsandwhistles) | 36 train-themed decor and utility blocks: station platforms, headlights, a "Metro" palette, grab bars, train pilots. |
+| [Create: Blocks & Bogies](https://modrinth.com/mod/blocks-bogies) | Cosmetic bogie styles chosen from a menu. Doesn't need Steam 'n' Rails. |
+
 ### Approved, add when needed
 Already vetted as OK to add; not in the pack yet only because they aren't needed now (the servers will be small). If a need comes up, add them to the pack for everyone, without re-litigating whether they belong (decided 2026-11-21).
 
