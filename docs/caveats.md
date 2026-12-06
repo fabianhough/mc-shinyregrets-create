@@ -20,7 +20,7 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 
 ### Some Modrinth environment values are unknown to packwiz
 - **Seen:** 2026-11-21.
-- **Detail:** Xaero's Minimap and World Map, CreativeCore and Sound Physics Remastered publish `client_only_server_optional`, and the shader packs publish `unknown`. packwiz doesn't recognise these and marks them `both` (client and server). FerriteCore's, Balm's and spark's `client_or_server` also becomes `both`, with a warning.
+- **Detail:** Xaero's Minimap and World Map, CreativeCore and Sound Physics Remastered publish `client_only_server_optional`, and the shader packs publish `unknown`. packwiz doesn't recognise these and marks them `both` (client and server). FerriteCore's, Balm's and spark's `client_or_server` also becomes `both`, with a warning. Added in 0.7.0: GeckoLib (`client_only_server_optional`), Cristel Lib and Towns and Towers (`server_only_client_optional`), also marked `both`.
 - **Action:** none. Harmless for a single client-and-server pack.
 
 ---
@@ -56,8 +56,13 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 - **Seen:** 2026-11-21, while Tectonic and Terralith were in the pack (0.3.0 to 0.4.0; removed before any server world existed).
 - **Detail:** terrain and biome mods shape chunks as they generate. Per Terralith's Modrinth page, it can't be removed from an existing world and shouldn't be added to one. Adding a worldgen mod later leaves a visible seam between old and new terrain; removing one can break the world.
 - **Action:** decide worldgen mods before the server's world is created. Structure mods are gentler: they generally only affect newly generated chunks.
-- **Decision (2026-12-06):** Terralith is planned for 0.7.0 on the existing server world; seams at the edge of explored land are accepted, and the group will head out to fresh territory (via the Nether, with Waystones for travel).
-- **If Terralith returns:** it moves granite, diorite and andesite into dedicated cave biomes, which can make andesite (core to early Create) harder to find. Its config option "Vanilla Stone Generation" or the add-on Terralith: ReStoned restores the vanilla blobs.
+- **Decision (2026-12-06):** Terralith shipped in 0.7.0 on the existing server world; seams at the edge of explored land are accepted, and the group will head out to fresh territory (via the Nether, with Waystones for travel). Terralith can't be removed from this world now.
+- **Stone:** Terralith moves granite, diorite and andesite into dedicated cave biomes, which would make andesite (core to early Create) harder to find. Terralith: ReStoned is in the pack to restore the vanilla blobs.
+
+### Critters and Companions: baby snail sit animation fails to load
+- **Seen:** 2026-12-06, testing 0.7.0.
+- **Detail:** Critters and Companions 2.7.0 logs an error parsing `baby_snail.animation.json`: the "sit" animation puts an easing name (`"easeInOutSine"`) inside a `vector` array where numbers belong. Only that one animation is skipped; everything else loads.
+- **Action:** none. Cosmetic; check whether a later version fixes it.
 
 ---
 
@@ -82,6 +87,15 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 - **Seen:** 2026-11-21.
 - **Detail:** the official Steam 'n' Rails (by IThundxr) has no 1.21.1 build. The pack uses "Steam 'n' Rails Neoforge" (`create-steam-n-rails-1.21.1`, by PoppyBlossom), a separate Modrinth project. Just Create SMP 2 runs it without problems. Pinned to stable 0.2.1; the 0.3.0 line is beta.
 - **Action:** none. Worth watching for an official 1.21.1 release, which would be the one to switch to. Bug reports go to the port, not the official project.
+
+---
+
+## Broken releases (pinned around)
+
+### Structory: Towers 1.0.17 won't load
+- **Seen:** 2026-12-06, testing 0.7.0.
+- **Detail:** the 1.0.17 jar's `META-INF/neoforge.mods.toml` has no `modLoader=` line, so NeoForge rejects it with an InvalidModFileException and the game won't start. Every earlier version has the line.
+- **Action:** pinned to 1.0.16 with `--version-id ioKwCTuD`. `packwiz update` would pick 1.0.17 again; only move past 1.0.16 once a fixed version exists.
 
 ---
 

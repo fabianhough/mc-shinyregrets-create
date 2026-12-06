@@ -1,12 +1,12 @@
 name = "shinyregrets-create"
 author = "faba"
-version = "0.6.1"
+version = "0.7.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b1a375b5050753fa8e182b8fd7fbd8d889a775ae35af22b1cca494e5efcd8cb3"
+hash = "3bc758455e969152fd74c6c5dc9b8d7868107147814ce1d8c91f245247d56a76"
 
 [versions]
 minecraft = "1.21.1"
