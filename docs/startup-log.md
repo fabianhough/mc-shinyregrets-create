@@ -21,7 +21,7 @@ Upgrade from 0.6.1 on the existing world. Summary from the server's `logs/latest
 - **New mods:** Terralith, Terralith: ReStoned, Towns and Towers, Structory, Structory: Towers (1.0.16), all seven YUNG's structure mods and Critters and Companions loaded, with Lithostitched (and its bundled Apollib), YUNG's API, Cristel Lib, GeckoLib and YACL.
 - **Startup:** `Done (0.915s)!` (existing world, spawn already generated); ModernFix reports 16.7 s total server load. Java 21.0.13 (Eclipse Adoptium).
 - **Backups:** backup on startup succeeded, with both chat notices.
-- **Join test:** pending.
+- **Join test:** a 0.7.0 client connected without problems.
 
 ### Harmless noise
 Same as 0.6.1: 538 loot-table errors, the `AbstractClientPlayer` dist error, the Create Dragons Plus data-map warning, the Create Cobblestone config warning and the Create Deco `placard` recipe error. New in 0.7.0:
