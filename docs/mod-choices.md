@@ -254,6 +254,7 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 | [Tectonic](https://modrinth.com/mod/tectonic) | Terrain-shape overhaul: continents, huge mountain ranges, deeper oceans. Adds no biomes; works with Terralith (and adds island volcanoes with it). In testing it felt overwhelming, with less variety per distance travelled (2026-12-06). |
 | [Lithosphere](https://modrinth.com/mod/lithosphere) | Terrain-shape overhaul in the same space as Tectonic, and makes biomes larger. Needs Lithostitched; conflicts with other datapacks that change overworld terrain (2026-12-06). |
 | [Dusty Decorations](https://modrinth.com/mod/dusty-decorations) | Rustic port and market decor. Its page calls it a work in progress (2026-12-06). |
+| [Naturalist](https://modrinth.com/mod/naturalist) | About 45 realistic animals, including predators (bears, alligators, lions, sharks and more). Removes vanilla farm animals from savannas and swamps and pigs from forests; adds ant hills. Each creature can be disabled in its config. No dependencies. Cool, but tough to fit right now (2026-12-06). |
 
 ### Create considerations
 Create add-ons we probably intend to add, with more thought, when the time is right; still not certain they're worth it. Likely to come in together as a later Create-focused update alongside Create Aeronautics (2026-12-06).
