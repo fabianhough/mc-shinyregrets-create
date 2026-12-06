@@ -59,6 +59,11 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 - **Decision (2026-12-06):** Terralith shipped in 0.7.0 on the existing server world; seams at the edge of explored land are accepted, and the group will head out to fresh territory (via the Nether, with Waystones for travel). Terralith can't be removed from this world now.
 - **Stone:** Terralith moves granite, diorite and andesite into dedicated cave biomes, which would make andesite (core to early Create) harder to find. Terralith: ReStoned is in the pack to restore the vanilla blobs.
 
+### Terralith leaves odd generation at chunk borders
+- **Seen:** 2026-12-06, testing 0.7.0 locally.
+- **Detail:** some chunk borders show leftovers such as floating blocks, where features from one chunk don't line up with terrain in the next. Cosmetic; it doesn't affect play.
+- **Action:** none. On the server, expect visible seams where 0.7.0 terrain meets land generated before it (see [Worldgen mods need deciding before the server world](#worldgen-mods-need-deciding-before-the-server-world)).
+
 ### Critters and Companions: baby snail sit animation fails to load
 - **Seen:** 2026-12-06, testing 0.7.0.
 - **Detail:** Critters and Companions 2.7.0 logs an error parsing `baby_snail.animation.json`: the "sit" animation puts an easing name (`"easeInOutSine"`) inside a `vector` array where numbers belong. Only that one animation is skipped; everything else loads.
