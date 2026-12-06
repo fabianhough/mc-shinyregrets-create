@@ -13,6 +13,31 @@ Summarize the logs here; don't commit raw logs (they can contain player names an
 
 ---
 
+## 0.7.0 (2026-12-06)
+
+Upgrade from 0.6.1 on the existing world. Summary from the server's `logs/latest.log` (the install step isn't in this log).
+
+### Working as intended
+- **New mods:** Terralith, Terralith: ReStoned, Towns and Towers, Structory, Structory: Towers (1.0.16), all seven YUNG's structure mods and Critters and Companions loaded, with Lithostitched (and its bundled Apollib), YUNG's API, Cristel Lib, GeckoLib and YACL.
+- **Startup:** `Done (0.915s)!` (existing world, spawn already generated); ModernFix reports 16.7 s total server load. Java 21.0.13 (Eclipse Adoptium).
+- **Backups:** backup on startup succeeded, with both chat notices.
+- **Join test:** pending.
+
+### Harmless noise
+Same as 0.6.1: 538 loot-table errors, the `AbstractClientPlayer` dist error, the Create Dragons Plus data-map warning, the Create Cobblestone config warning and the Create Deco `placard` recipe error. New in 0.7.0:
+
+| What | Count | Why it's harmless |
+|---|---|---|
+| YUNG's Better End Island: `key missing: bei_ExtraDragonFight` | 1 | The existing world's saved data predates the mod, so it has no entry for the mod's dragon-fight state yet; the mod creates it. |
+| Refmap warnings for the YUNG's mods, GeckoLib and YACL | a few | Normal outside a development environment (same as the existing ones). |
+| Critters and Companions mixin `Shift.BY=1 ... exceeds the maximum allowed value` | 1 | A mixin-style warning; the injection still applies. Also seen in the local test. |
+
+### Worth noting
+- **New terrain only in new chunks.** Land explored before 0.7.0 keeps its old terrain; expect seams at its edge (see [Caveats](caveats.md#worldgen-mods-need-deciding-before-the-server-world)).
+- **Terralith can't be removed from this world** from now on.
+
+---
+
 ## 0.6.1 (2026-12-05)
 
 Upgrade from 0.6.0. Summary from the server's `logs/latest.log` (the install step isn't in this log).
