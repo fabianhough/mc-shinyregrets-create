@@ -56,6 +56,7 @@ Working policy: we trust packwiz's dependency handling. If packwiz adds a file b
 - **Seen:** 2026-11-21, while Tectonic and Terralith were in the pack (0.3.0 to 0.4.0; removed before any server world existed).
 - **Detail:** terrain and biome mods shape chunks as they generate. Per Terralith's Modrinth page, it can't be removed from an existing world and shouldn't be added to one. Adding a worldgen mod later leaves a visible seam between old and new terrain; removing one can break the world.
 - **Action:** decide worldgen mods before the server's world is created. Structure mods are gentler: they generally only affect newly generated chunks.
+- **Decision (2026-12-06):** Terralith is planned for 0.7.0 on the existing server world; seams at the edge of explored land are accepted, and the group will head out to fresh territory (via the Nether, with Waystones for travel).
 - **If Terralith returns:** it moves granite, diorite and andesite into dedicated cave biomes, which can make andesite (core to early Create) harder to find. Its config option "Vanilla Stone Generation" or the add-on Terralith: ReStoned restores the vanilla blobs.
 
 ---

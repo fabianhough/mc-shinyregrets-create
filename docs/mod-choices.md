@@ -242,6 +242,29 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 
 ---
 
+## Planned updates
+The roadmap as of 2026-12-06. Mods listed here are intended, not yet added; each update still goes through the usual research, local test and PR.
+
+### 0.7.0: worldgen and critters
+New things to find in the world, without changing how the game is played (few new recipes or systems). New terrain only appears in newly generated chunks; seams at the edge of explored land are accepted.
+
+| Mod | Why |
+|---|---|
+| [Terralith](https://modrinth.com/mod/terralith) | About 95 new biomes and reworked vanilla ones, using only vanilla blocks. Server-side. Needs Lithostitched. Can't be removed from a world once added. |
+| [Terralith: ReStoned](https://modrinth.com/mod/terralith-restoned) | Official add-on that restores the vanilla andesite, diorite and granite blobs Terralith moves into cave biomes (andesite matters for early Create). |
+| [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | More kinds of villages and pillager outposts. |
+| [Structory](https://modrinth.com/mod/structory) + [Structory: Towers](https://modrinth.com/mod/structory-towers) | Small atmospheric structures (ruins, cottages, graveyards, towers) with loot. Same team as Terralith. |
+| YUNG's: [Better Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses), [Better Strongholds](https://modrinth.com/mod/yungs-better-strongholds), [Better Witch Huts](https://modrinth.com/mod/yungs-better-witch-huts), [Better End Island](https://modrinth.com/mod/yungs-better-end-island), [Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples), [Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples), [Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments) | Redesigns of existing vanilla structures into real adventure destinations, without adding more structures to the world (and without boss mods). The temples and monuments are rare, so they don't crowd the world. Server-side; need YUNG's API. YUNG's Better Mineshafts and Better Dungeons are left out as the ones most likely to feel overwhelming. |
+| [Critters and Companions](https://modrinth.com/mod/critters-and-companions) | 16 small, mostly friendly creatures, most tameable with a useful perk. Removes nothing from vanilla. Needs YACL and GeckoLib (Architectury is already in the pack). |
+
+If chunk generation lags while exploring the new terrain, use Chunky (approved, add when needed) to pre-generate after these mods are in. C2ME was considered and not chosen: every NeoForge 1.21.1 build is alpha, and it warns that modded world generators may conflict with it.
+
+### 0.8.0: Create
+Create Aeronautics plus a set of Create add-ons, chosen from [Create considerations](#create-considerations) when the time comes.
+
+### Decor
+Once the group is past the End and into creative building, decor comes in as patch releases, chosen from [Decor considerations](#decor-considerations).
+
 ## Under consideration
 | Mod | Notes |
 |---|---|
@@ -254,6 +277,7 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 | [Tectonic](https://modrinth.com/mod/tectonic) | Terrain-shape overhaul: continents, huge mountain ranges, deeper oceans. Adds no biomes; works with Terralith (and adds island volcanoes with it). In testing it felt overwhelming, with less variety per distance travelled (2026-12-06). |
 | [Lithosphere](https://modrinth.com/mod/lithosphere) | Terrain-shape overhaul in the same space as Tectonic, and makes biomes larger. Needs Lithostitched; conflicts with other datapacks that change overworld terrain (2026-12-06). |
 | [Dusty Decorations](https://modrinth.com/mod/dusty-decorations) | Rustic port and market decor. Its page calls it a work in progress (2026-12-06). |
+| [Touhou Little Maid](https://modrinth.com/mod/touhou-little-maid) | Maid companions. Tested in a creative world before 0.6.1: interesting, but adds more bulk than expected (for example, it replaces slime mobs with its own versions). Set aside (2026-12-05). |
 | [Naturalist](https://modrinth.com/mod/naturalist) | About 45 realistic animals, including predators (bears, alligators, lions, sharks and more). Removes vanilla farm animals from savannas and swamps and pigs from forests; adds ant hills. Each creature can be disabled in its config. No dependencies. Cool, but tough to fit right now (2026-12-06). |
 
 ### Create considerations
@@ -269,6 +293,7 @@ Create add-ons we probably intend to add, with more thought, when the time is ri
 | [Create: Interiors](https://modrinth.com/mod/interiors) | Chairs, kelp seats and sofas that work as seats on contraptions and trains. |
 | [Create: Bells & Whistles](https://modrinth.com/mod/bellsandwhistles) | 36 train-themed decor and utility blocks: station platforms, headlights, a "Metro" palette, grab bars, train pilots. |
 | [Create: Blocks & Bogies](https://modrinth.com/mod/blocks-bogies) | Cosmetic bogie styles chosen from a menu. Doesn't need Steam 'n' Rails. |
+| [Create: Ornithopter Glider](https://modrinth.com/mod/create-ornithopter-glider) | A simple Create-styled glider. |
 
 ### Decor considerations
 Decor mods we probably intend to add, with more thought, when the time is right; still not certain they're worth it (2026-12-06). All add blocks, so they're needed on clients too.
@@ -291,8 +316,8 @@ Already vetted as OK to add; not in the pack yet only because they aren't needed
 
 ### Candidates for categories not yet filled
 Each has a NeoForge 1.21.1 build, either checked on its own page or present in ATM10's modlist. None are decided.
-- **Terrain and biomes:** Tectonic, Terralith, Regions Unexplored, Oh The Biomes We've Gone. Tectonic and Terralith were in the pack from 0.3.0 to 0.4.0 and were removed on 2026-11-21: vanilla world generation is enough of a novelty for now. Worldgen mods need deciding before the server's world is created (see [Caveats](caveats.md#worldgen-mods-need-deciding-before-the-server-world)).
-- **Structures and dungeons:** YUNG's suite (Better Dungeons, Better Mineshafts, Desert Temples, Strongholds, Nether Fortresses, End Island), When Dungeons Arise, Dungeon Crawl, Integrated Dungeons and Structures, Dungeons and Taverns, Repurposed Structures, Towns and Towers, Villages & Pillages, Deeper and Darker.
+- **Terrain and biomes:** Regions Unexplored, Oh The Biomes We've Gone. (Terralith is planned for 0.7.0; Tectonic and Lithosphere are under consideration. Tectonic and Terralith were in the pack from 0.3.0 to 0.4.0 and were removed on 2026-11-21, when vanilla world generation was enough of a novelty.)
+- **Structures and dungeons:** Dungeon Crawl, Integrated Dungeons and Structures, Deeper and Darker. (The structure set for 0.7.0 is chosen; see [Planned updates](#planned-updates).)
 - **Weapons and gear (no magic):** Artifacts, Relics.
 - **Mobs and bosses:** L_Ender's Cataclysm; Alex's Mobs (unofficial 1.21.1 port only).
 - **Ideas from Just Create SMP 2:** FTB Chunks, Vanilla Backport and Copper Age Backport for vanilla catch-up, KubeJS and LootJS for scripting (needed for found-versus-made gear).
