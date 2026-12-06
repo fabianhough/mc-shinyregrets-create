@@ -246,6 +246,14 @@ Not exceptions, but worth knowing: Iris (`1.8.14-beta.1`) and Ok Zoomer (`10.0.0
 | Mod | Notes |
 |---|---|
 | [Crafting Tweaks](https://modrinth.com/mod/crafting-tweaks) | Rotate, balance, spread or clear crafting grids; right-click the output to craft a full stack. Stable, needs only Balm; Sophisticated Backpacks and Storage list it as an optional integration. Its hold-**W** transfer may overlap Create's hold-W Ponder in inventory screens (untested). Considered for later (2026-12-05). |
+| [Shuffle](https://modrinth.com/mod/shuffle) | Places a random block from your hotbar each time you build, for textured walls and floors. A nice tool, not wanted yet (2026-12-06). |
+| [Entity Model Features](https://modrinth.com/mod/entity-model-features) / [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) | Client-side support for resource packs with custom, random or emissive mob models and textures (OptiFine format). Only useful if we adopt such resource packs (2026-12-06). |
+| [C2ME](https://modrinth.com/mod/c2me-neoforge) | Faster chunk generation and loading. Little gain for two players on vanilla terrain; revisit if Terralith or another bigger worldgen mod is added (Lithosphere's page recommends it) (2026-12-06). |
+| [FancyMenu](https://modrinth.com/mod/fancymenu) | Customizes the title screen and other menus. Mostly pack branding (2026-12-06). |
+| [Streams Reflowing](https://modrinth.com/mod/streams-reflowing) | Streams that follow the terrain downhill, lakes at different heights, rivers that flow toward the ocean. Also changes how all water flows (a config toggle), which might affect Create water setups (untested). Needed on client and server. Interesting, not a priority (2026-12-06). |
+| [Tectonic](https://modrinth.com/mod/tectonic) | Terrain-shape overhaul: continents, huge mountain ranges, deeper oceans. Adds no biomes; works with Terralith (and adds island volcanoes with it). In testing it felt overwhelming, with less variety per distance travelled (2026-12-06). |
+| [Lithosphere](https://modrinth.com/mod/lithosphere) | Terrain-shape overhaul in the same space as Tectonic, and makes biomes larger. Needs Lithostitched; conflicts with other datapacks that change overworld terrain (2026-12-06). |
+| [Dusty Decorations](https://modrinth.com/mod/dusty-decorations) | Rustic port and market decor. Its page calls it a work in progress (2026-12-06). |
 
 ### Approved, add when needed
 Already vetted as OK to add; not in the pack yet only because they aren't needed now (the servers will be small). If a need comes up, add them to the pack for everyone, without re-litigating whether they belong (decided 2026-11-21).
